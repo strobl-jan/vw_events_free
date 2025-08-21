@@ -1,0 +1,27 @@
+.vw-events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 16px;
+}
+.vw-event-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06);
+    border: 1px solid rgba(0,0,0,.06);
+}
+.vw-event-title { margin: 0 0 8px; font-weight: 700; line-height: 1.25; }
+.vw-event-meta { font-size: 14px; color: #555; display: grid; gap: 4px; }
+.vw-event-excerpt { margin: 12px 0; color: #333; }
+.vw-event-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.vw-event-link, .vw-event-ics, .vw-event-ext {
+    text-decoration: none; font-weight: 600; padding: 6px 10px; border-radius: 8px;
+    border: 1px solid #ddd;
+}
+.vw-event-link:hover, .vw-event-ics:hover, .vw-event-ext:hover { border-color: #aaa; }
+@media (prefers-color-scheme: dark) {
+    .vw-event-card { background:#1f1f1f; color:#eee; border-color:rgba(255,255,255,.08) }
+    .vw-event-meta { color:#bbb; }
+    .vw-event-link, .vw-event-ics, .vw-event-ext { border-color:#444; color:#ddd; }
+    .vw-event-link:hover, .vw-event-ics:hover, .vw-event-ext:hover { border-color:#666; }
+}

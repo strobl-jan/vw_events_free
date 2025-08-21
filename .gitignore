@@ -5,22 +5,19 @@
 .DS_Store
 Thumbs.db
 
-# Composer / Node
+# Vendor/Node
 vendor/
 node_modules/
 
-# Build/output
+# Build
 build/
 *.zip
 
-# WordPress logy/cache
+# WP caches
 wp-content/cache/
 wp-content/uploads/
 wp-content/upgrade/
 debug.log
 
-# Překlady, pokud generuješ binárky
 *.mo
-
-# Lokální konfigy
 .env
