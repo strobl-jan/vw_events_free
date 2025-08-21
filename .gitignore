@@ -1,0 +1,26 @@
+# PhpStorm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Composer / Node
+vendor/
+node_modules/
+
+# Build/output
+build/
+*.zip
+
+# WordPress logy/cache
+wp-content/cache/
+wp-content/uploads/
+wp-content/upgrade/
+debug.log
+
+# Překlady, pokud generuješ binárky
+*.mo
+
+# Lokální konfigy
+.env
